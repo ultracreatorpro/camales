@@ -929,6 +929,34 @@
 
     let activeCategory = "Todas";
 
+        const iconosCategoria = {
+      "Todas": "🔥",
+      "Frases": "💬",
+      "Videos": "🎥",
+      "Literatura": "📖",
+      "Películas": "🎬",
+      "Música": "🎵",
+      "Curiosidades": "💡",
+      "Stickers": "😄",
+      "Random": "🎲",
+      "Educativo": "📚",
+      "Memes": "😂",
+      "Imágenes": "🖼️",
+      "Arte": "🎨",
+      "Aplicaciones": "📱",
+      "Deportes": "⚽",
+      "Recetas": "🍳",
+      "Salud": "✨",
+      "Ciencia": "🔬",
+      "Trivia": "🧠",
+      "Entretenimiento": "🎭",
+      "Woman": "💃",
+      "Lotería": "🍀",
+      "Adivinanzas": "❓",
+      "Videojuegos": "🎮",
+      "Motivación": "🚀"
+    };
+
     // Generar chips de categorías automáticamente ordenadas por cantidad
     function buildCategoryChips() {
       const counts = {};
@@ -943,7 +971,8 @@
         const btn = document.createElement("button");
         btn.className = "chip" + (cat === activeCategory ? " active" : "");
         const countLabel = cat === "Todas" ? canales.length : counts[cat];
-        btn.textContent = `${cat} (${countLabel})`;
+        const icono = iconosCategoria[cat] || "📌";
+        btn.textContent = `${icono} ${cat} (${countLabel})`;
         btn.addEventListener("click", () => {
           activeCategory = cat;
           document.querySelectorAll(".chip").forEach(el => el.classList.remove("active"));
@@ -953,6 +982,7 @@
         categoryChips.appendChild(btn);
       });
     }
+
 
     // Renderizar tarjetas según búsqueda y categoría
     function renderChannels() {
