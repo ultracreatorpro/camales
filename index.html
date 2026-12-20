@@ -302,8 +302,6 @@
       border-radius: var(--radius-lg);
       padding: 18px;
       margin: 24px 0 26px;
-      position: sticky;
-      top: 12px;
       z-index: 20;
       box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
     }
@@ -345,11 +343,9 @@
     }
 
     .category-chips {
-      display: flex;
-      gap: 8px;
-      overflow-x: auto;
-      padding-bottom: 4px;
-      scrollbar-width: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
     }
 
     .category-chips::-webkit-scrollbar {
