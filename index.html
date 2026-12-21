@@ -779,6 +779,155 @@
       max-width: 720px;
       margin: 6px auto;
     }
+
+        /* === TEMA VERDE CLARO DESDE PROMOCIONADOS HACIA ABAJO === */
+    body {
+      background-color: #eaf6ef;
+      color: #0f172a;
+    }
+
+    /* Mantiene el encabezado superior oscuro */
+    .hero-wrapper {
+      background-color: #0b1117;
+      color: #f1f5f9;
+    }
+
+    .hero-gradient {
+      background: linear-gradient(180deg, rgba(11, 17, 23, 0.45) 0%, rgba(11, 17, 23, 0.92) 75%, #0b1117 100%);
+    }
+
+    /* Tarjetas y contenedores en blanco limpio */
+    .promo-card,
+    .filter-panel,
+    .channel-card,
+    .reason-card,
+    .faq-item,
+    .empty-state {
+      background: #ffffff;
+      border-color: #d4e8dc;
+      box-shadow: 0 4px 14px rgba(15, 45, 28, 0.06);
+      color: #0f172a;
+    }
+
+    .promo-card:hover,
+    .channel-card:hover {
+      background: #f8fcfa;
+      border-color: var(--accent-green);
+    }
+
+    /* Textos oscuros para buena lectura */
+    .promo-title,
+    .section-title,
+    .promo-name,
+    .card-title,
+    .reason-card h3,
+    .faq-question,
+    .cta-box h2 {
+      color: #0f172a;
+    }
+
+    .promo-desc,
+    .promo-meta,
+    .results-meta,
+    .reason-card p,
+    .faq-answer,
+    .cta-box p,
+    footer {
+      color: #475569;
+    }
+
+    /* Buscador y botones de categorías */
+    .search-box input {
+      background: #f2f9f5;
+      border-color: #cce3d6;
+      color: #0f172a;
+    }
+
+    .search-box input::placeholder {
+      color: #64748b;
+    }
+
+    .chip {
+      background: #f2f9f5;
+      color: #334155;
+      border-color: #cce3d6;
+    }
+
+    .chip:hover {
+      background: #e2f3e9;
+      color: #0f172a;
+    }
+
+    /* Puntitos del carrusel y detalles */
+    .promo-dot {
+      background: rgba(15, 23, 42, 0.2);
+    }
+
+    .promo-badge,
+    .card-category {
+      background: #dcfce7;
+      color: #15803d;
+      border-color: #bbf7d0;
+    }
+
+    /* Caja final y pie de página */
+    .cta-box {
+      background: linear-gradient(135deg, #dcfce7, #ffffff);
+      border-color: #86efac;
+    }
+
+    footer {
+      border-top-color: #d4e8dc;
+    }
+
+        /* === ENCABEZADO EN VERDE CLARO A JUEGO === */
+    .hero-wrapper {
+      background: linear-gradient(180deg, #d5f2e1 0%, #eaf6ef 100%);
+      color: #0f172a;
+      border-bottom: 1px solid #cce3d6;
+    }
+
+    .hero-bg,
+    .hero-gradient {
+      display: none;
+    }
+
+    .nav-icon-btn {
+      background: #ffffff;
+      color: #0f172a;
+      border-color: #cce3d6;
+      box-shadow: 0 2px 8px rgba(15, 45, 28, 0.06);
+    }
+
+    .nav-icon-btn:hover {
+      background: #f8fcfa;
+    }
+
+    .hero-badge {
+      background: #ffffff;
+      color: #15803d;
+      border-color: #86efac;
+    }
+
+    .hero-title {
+      color: #0f172a;
+    }
+
+    .hero-subtitle {
+      color: #475569;
+    }
+
+    .btn-secondary {
+      background: #ffffff;
+      color: #0f172a;
+      border-color: #cce3d6;
+      box-shadow: 0 4px 12px rgba(15, 45, 28, 0.06);
+    }
+
+    .btn-secondary:hover {
+      background: #f8fcfa;
+      border-color: var(--accent-green);
+    }
   </style>
 </head>
 <body>
